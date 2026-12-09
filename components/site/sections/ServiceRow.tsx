@@ -9,10 +9,11 @@ interface ServiceRowProps {
   title: string
   bullets: readonly string[]
   tone?: 'default' | 'soft'
+  proof?: { anchor: string; href: string }
 }
 
 /** One service: big index number on the left, label + outcome headline + bullets on the right. */
-export function ServiceRow({ id, number, label, title, bullets, tone = 'default' }: ServiceRowProps) {
+export function ServiceRow({ id, number, label, title, bullets, tone = 'default', proof }: ServiceRowProps) {
   return (
     <Section id={id} tone={tone} aria-labelledby={`${id}-title`}>
       <Container>
@@ -30,6 +31,11 @@ export function ServiceRow({ id, number, label, title, bullets, tone = 'default'
                 <li key={b}>{b}</li>
               ))}
             </ul>
+            {proof && (
+              <p>
+                <a href={proof.href}>{proof.anchor}</a>
+              </p>
+            )}
           </div>
         </div>
       </Container>

@@ -10,6 +10,8 @@ export interface ServiceEntry {
   label: string
   title: string
   bullets: readonly string[]
+  /** Optional internal link to a live case study, shown after the bullets */
+  proof?: { anchor: string; href: string }
 }
 
 export const SERVICES: readonly ServiceEntry[] = [
@@ -32,6 +34,10 @@ export const SERVICES: readonly ServiceEntry[] = [
       'CRO roadmap built and prioritized by revenue impact',
       'One variable fixed at a time, every decision documented',
     ],
+    proof: {
+      anchor: "how Clarity data fixed one streetwear store's conversion",
+      href: '/case-studies/us-streetwear-brand',
+    },
   },
   {
     id: 'performance-ads',
@@ -43,6 +49,10 @@ export const SERVICES: readonly ServiceEntry[] = [
       'Budget scaled a max of 20% every 3-4 days, reviewed weekly',
       'Google Ads added for fuller scopes: search, Shopping, Performance Max',
     ],
+    proof: {
+      anchor: "EZDTFMaker's ad and retention results",
+      href: '/case-studies/ezdtfmaker',
+    },
   },
   {
     id: 'seo',
