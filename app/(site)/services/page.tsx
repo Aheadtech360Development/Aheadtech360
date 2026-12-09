@@ -10,10 +10,11 @@ import { SERVICES, SERVICES_FINAL_CTA, SERVICES_HERO, SERVICES_VIDEOS_EYEBROW } 
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Services',
+  title: 'Fashion Ecommerce Marketing Agency Services | AheadTech360',
   description:
-    'Website development, CRO, performance ads, SEO, email marketing, and custom development for fashion and apparel stores. Buy the whole system, or just what you need.',
+    'Six ecommerce services for fashion and apparel stores: CRO, performance ads, SEO, email marketing, web development and custom builds. Each works on its own. Retainers start at $1,000/mo, plus a one-time setup fee. Book a 15-minute call with the founders.',
   path: '/services',
+  raw: true,
 })
 
 export default function ServicesPage() {
