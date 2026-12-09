@@ -1,6 +1,6 @@
 export const SERVICES_HERO = {
   badge: 'Services',
-  title: 'Six services. Buy the whole system, or just what you need.',
+  title: 'Six ecommerce marketing services for fashion and apparel stores',
   lead: 'Every service on this list works standalone. Most clients start with one and add the rest as it proves out.',
 } as const
 
@@ -59,7 +59,7 @@ export const SERVICES: readonly ServiceEntry[] = [
     label: 'SEO',
     title: 'Gets found by buyers already searching, without paying for every click',
     bullets: [
-      'Technical audit: speed, schema, indexing, sitemap',
+      'Technical review: speed, schema, indexing, sitemap',
       'Keyword strategy mapped to real buyer intent, not vanity volume',
       'On-page optimization plus an ongoing content and backlink program',
       'Rankings and organic traffic tracked monthly',
