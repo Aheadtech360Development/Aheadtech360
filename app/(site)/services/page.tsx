@@ -30,6 +30,7 @@ export default function ServicesPage() {
           title={service.title}
           bullets={service.bullets}
           tone={i % 2 === 0 ? 'soft' : 'default'}
+          proof={service.proof}
         />
       ))}
 
